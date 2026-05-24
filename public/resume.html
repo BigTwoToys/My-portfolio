@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jann Norfil Visitacion - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        .resume-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .resume-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem;
+            text-align: center;
+        }
+
+        .resume-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .resume-header .title {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .contact-info span {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .resume-body {
+            padding: 3rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .item-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.25rem;
+        }
+
+        .item-subtitle {
+            color: #667eea;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-date {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-description {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #f0f0f0;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #667eea;
+        }
+
+        .print-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+
+        .print-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .print-btn {
+                display: none;
+            }
+            .resume-container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            .resume-header {
+                padding: 2rem;
+            }
+            .resume-body {
+                padding: 1.5rem;
+            }
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 9V3h12v6"/>
+            <path d="M6 21h12v-6H6z"/>
+            <path d="M18 9H6a2 2 0 0 0-2 2v6h4"/>
+            <path d="M20 13v-2a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2"/>
+            <circle cx="17" cy="12" r="0.5" fill="currentColor"/>
+        </svg>
+        Print / Save as PDF
+    </button>
+
+    <div class="resume-container">
+        <div class="resume-header">
+            <h1>Jann Norfil P. Visitacion</h1>
+            <div class="title">Front-End Developer</div>
+            <div class="contact-info">
+                <span>📧 jpvisitacion.student@asiancollege.edu.ph</span>
+                <span>📍 Maslog, Sibulan, Negros Oriental</span>
+                <span>💻 github.com/BigTwoToys</span>
+            </div>
+        </div>
+
+        <div class="resume-body">
+            <div class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="item-description">Passionate front-end developer with 3+ years of experience building exceptional digital experiences. Specialized in React, TypeScript, and modern web technologies. Dedicated to creating responsive, accessible, and performant web applications that make a positive impact.</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-item">
+                    <div class="item-title">Front-End Developer</div>
+                    <div class="item-subtitle">Freelance</div>
+                    <div class="item-date">2022 - Present</div>
+                    <div class="item-description">Developed and maintained multiple client websites using React and modern frameworks. Collaborated with designers to implement responsive, pixel-perfect interfaces. Optimized web performance achieving 95+ Lighthouse scores.</div>
+                </div>
+                <div class="experience-item">
+                    <div class="item-title">Web Development Intern</div>
+                    <div class="item-subtitle">Local Tech Company</div>
+                    <div class="item-date">2021 - 2022</div>
+                    <div class="item-description">Assisted in building internal tools and customer-facing websites. Gained hands-on experience with React, TypeScript, and Tailwind CSS. Participated in code reviews and agile development processes.</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Education</h2>
+                <div class="education-item">
+                    <div class="item-title">Bachelor of Science in Information Technology</div>
+                    <div class="item-subtitle">Asian College of Technology</div>
+                    <div class="item-date">2020 - 2024</div>
+                    <div class="item-description">Major in Web Development. Graduated with honors. Coursework included Advanced Web Development, Database Management, and UI/UX Design.</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills">
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">HTML5/CSS3</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Git/GitHub</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">React Native</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Supabase</span>
+                    <span class="skill-tag">REST APIs</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Certifications</h2>
+                <div class="experience-item">
+                    <div class="item-title">Introduction to CSS</div>
+                    <div class="item-description">Responsive CSS layout, Flexbox & Grid, Visual Styling</div>
+                </div>
+                <div class="experience-item">
+                    <div class="item-title">Setting Up Computer Networks</div>
+                    <div class="item-description">Network Architecture, Router Configuration, Security</div>
+                </div>
+                <div class="experience-item">
+                    <div class="item-title">Setting Up Computer Servers</div>
+                    <div class="item-description">Server Deployment, Service Configuration</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Projects</h2>
+                <div class="experience-item">
+                    <div class="item-title">Portfolio Website</div>
+                    <div class="item-description">Built a modern, responsive portfolio using React and TypeScript. Implemented smooth animations and integrated Supabase for contact form functionality.</div>
+                </div>
+                <div class="experience-item">
+                    <div class="item-title">E-commerce Platform</div>
+                    <div class="item-description">Developed a full-featured e-commerce site with product filtering, cart functionality, and payment integration using React and Stripe.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
